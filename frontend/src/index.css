@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-herb-cream text-herb-brown;
+    font-family: 'Georgia', serif;
+  }
+}
+
+@layer utilities {
+  .ink-brush {
+    background: linear-gradient(180deg, rgba(74, 124, 89, 0.1) 0%, rgba(143, 188, 143, 0.05) 100%);
+    border-left: 3px solid #4A7C59;
+  }
+
+  .herb-card {
+    @apply bg-white/80 backdrop-blur-sm border border-herb-green/20 shadow-lg;
+    transition: all 0.3s ease;
+  }
+
+  .herb-card:hover {
+    @apply shadow-xl border-herb-green/40;
+    transform: translateY(-2px);
+  }
+}
